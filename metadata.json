@@ -1,0 +1,6 @@
+{
+  "name": "ExamEcho AI",
+  "description": "A GenAI-powered mental wellness companion for students preparing for competitive exams like NEET, JEE, CUET, CAT, GATE, UPSC and Board Exams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
